@@ -127,12 +127,12 @@ with PdfPages('Samarkand_Mangal_Spec_R12-v12.1.pdf') as pdf:
     rows = [['K', 'Lò kazan (than / củi)\nKazan hearth', '800 × 800 × 750', 'Xây gạch chịu lửa, miệng Ø560 đỡ kazan gang Ø600 (≈50 L), cửa tro 250×200, ghi gang\nFirebrick hearth, Ø560 ring for a Ø600 cast-iron kazan, ash door, cast grate', 'NT xây · kazan: ?'],
             ['M', 'Mangal nướng xiên\nSkewer grill', '1900 × 800 × 850', 'Thân xây gạch + lót gạch chịu lửa; lòng than 1700×300 sâu 180 bằng thép 5 mm / inox 310S tháo được; kệ than dưới\nBrick body, firebrick-lined; removable 5 mm steel firebox 1700×300×180; charcoal shelf below', 'NT xây · lòng thép: ?'],
             ['T', 'Tandoor\nTandoor oven', '1000 × 1000 × 950', 'Chum đất nung Ø600 miệng Ø350, chèn cách nhiệt vermiculite / cát, vỏ xây gạch ốp men, nắp inox\nClay pot Ø600, mouth Ø350, vermiculite or sand insulation, glazed-brick casing, st. steel lid', 'NT xây · chum: ?'],
-            ['D', 'Máy doner than\nCharcoal doner', '600 × 650 × 850+900', 'Bàn inox 600×650 cao 850 + máy doner đứng dùng than, mô-tơ quay 0,2 kW, khay hứng mỡ\nSt. steel stand + vertical charcoal doner grill, 0.2 kW rotisserie motor, drip tray', 'CĐT'],
+            ['D', 'Máy doner than\nCharcoal doner', '600 × 650 × 850+900', 'Bàn inox 600×650 cao 850 + máy doner đứng dùng than, mô-tơ quay 0,2 kW, khay hứng mỡ\nSt. steel stand + vertical charcoal doner grill, 0.2 kW rotisserie motor, drip tray', '?'],
             ['V', 'Tủ trưng bày lạnh\nChilled display', '2760 × 580 × 1300', 'Bệ xây ốp gạch cao 850 + tủ kính lạnh 0,8 kW trưng bày xiên; 4 đèn chiếu\nTiled base h 850 + refrigerated glass display 0.8 kW for skewers; 4 spot lamps', 'NT bệ · tủ: ?'],
             ['W', 'Chậu rửa đôi\nDouble sink', '1200 × 650 × 850', 'Inox 304, 2 hộc 450×450, nước nóng + lạnh, bẫy mỡ 40 L phía dưới\nSt. steel 304, 2 bowls, hot + cold, 40 L grease trap below', '?'],
-            ['F', 'Bàn sơ chế có tủ mát\nPrep table with fridge', '1500 × 650 × 850', 'Bàn inox, tủ mát 2 cánh dưới bàn 0,4 kW\nSt. steel table with a 2-door under-counter fridge 0.4 kW', 'CĐT'],
+            ['F', 'Bàn sơ chế có tủ mát\nPrep table with fridge', '1500 × 650 × 850', 'Bàn inox, tủ mát 2 cánh dưới bàn 0,4 kW\nSt. steel table with a 2-door under-counter fridge 0.4 kW', '?'],
             ['S', 'Chậu rửa tay\nHand sink', '400 × 450', 'Inox, vòi gạt gối / cảm ứng\nSt. steel, knee or sensor tap', '?'],
-            ['C', 'Thùng than + thùng tro\nCharcoal + ash bins', '500 × 500', 'Thùng thép có nắp: than ≤ 50 kg, tro riêng\nLidded steel bins: charcoal ≤ 50 kg, separate ash bin', 'CĐT'],
+            ['C', 'Thùng than + thùng tro\nCharcoal + ash bins', '500 × 500', 'Thùng thép có nắp: than ≤ 50 kg, tro riêng\nLidded steel bins: charcoal ≤ 50 kg, separate ash bin', '?'],
             ['H', 'Chụp hút + quạt\nHood + fan', '4720 × 1300 × 500', 'Inox 304 dày 1,2; phin lọc mỡ baffle + lưới chắn tia lửa; ≈ 8.000–9.000 m³/h (SƠ BỘ); quạt ly tâm chịu nhiệt ≈ 3 kW 3P + biến tần\nSt. steel 1.2 mm, baffle grease filters + spark arrestor; ≈ 8,000–9,000 m³/h (PRELIMINARY); heat-rated fan ≈ 3 kW 3-ph + VSD', 'NT']]
     table(ax, 268, 268, ['#', 'Hạng mục / Item', 'D × S × C (mm)', 'Quy cách / Specification', 'Cấp'], rows, [6, 24, 19, 74, 16], fs=3.7, rh=6.0)
     ax.text(14, 44, 'NT = nhà thầu / contractor · CĐT = chủ đầu tư / owner · ? = chưa quyết định, báo giá tách riêng / not decided, price separately\nN = điểm cấp nước + thoát / water + drain point · FD = phễu thu sàn Ø110 / floor drain', fontsize=5.0, color=MUT, va='top', linespacing=1.5)
@@ -173,7 +173,7 @@ with PdfPages('Samarkand_Mangal_Spec_R12-v12.1.pdf') as pdf:
     ax.text(262, yq, '5. CẦN XÁC NHẬN / TO BE CONFIRMED', fontsize=6.4, fontweight='bold', color=RED)
     Q = ['• Lưu lượng hút, kích thước ống, công suất quạt: SƠ BỘ — nhà thầu M&E tính toán.', '  Extraction rate, duct size and fan power are PRELIMINARY — M&E contractor to calculate.',
          '• Vị trí xả khói phải được ban quản lý toà nhà chấp thuận (xem MG-01).', '  The smoke discharge point needs the building management\'s approval (see MG-01).',
-         '• Kích thước thật của kazan, chum tandoor, máy doner: theo model CĐT mua — chốt trước khi xây lò.', '  Actual sizes of the kazan, tandoor pot and doner machine follow the models the owner buys — fix before building the hearths.',
+         '• Kích thước thật của kazan, chum tandoor, máy doner: theo model được chọn — chốt trước khi xây lò.', '  Actual sizes of the kazan, tandoor pot and doner machine follow the selected models — fix before building the hearths.',
          '• Tường phố hiện trạng và điểm đấu nối cấp thoát nước: kiểm tra khi khảo sát.', '  Existing street-side wall and the water / drain connection points: check at the site survey.']
     for i, t in enumerate(Q): ax.text(262, yq - 5 - i * 4.0, t, fontsize=4.7, va='top', color=INK if i % 2 == 0 else MUT)
     pdf.savefig(fig); plt.close(fig)

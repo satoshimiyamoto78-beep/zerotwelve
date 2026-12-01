@@ -69,7 +69,7 @@ with PdfPages('Samarkand_Bar_Spec_R12-v12.1.pdf') as pdf:
     for i, (vi, en) in enumerate(L):
         y = 93.5 - i * 7.4; bub(ax, 17, y - 1.6, chr(97 + i), col=INK, r=2.0, fs=4.6); ax.text(22, y, vi, fontsize=5.0, va='center'); ax.text(22, y - 3.3, en, fontsize=4.4, va='center', color=MUT)
     ax.text(14, 41, 'QUẦY SAU: thùng plywood chống nước phủ laminate vân sồi; mặt đá thạch anh / inox +0.900 sâu 550, len chắn nước 100; khoang hở cho tủ mát & máy làm đá (thông gió sau 50).\nBACK COUNTER: waterproof plywood carcass, oak-look laminate; quartz or st. steel top +0.900, 550 deep, 100 upstand; open bays for the fridges and ice maker (50 mm rear ventilation gap).', fontsize=4.8, va='top', linespacing=1.5)
-    ax.text(14, 27, 'Kích thước khoang thiết bị (600 / 860) là theo thiết bị phổ thông — chốt lại theo model CĐT mua trước khi đóng tủ.  /  Appliance bay sizes (600 / 860) are generic — confirm against the models the owner buys before making the carcasses.', fontsize=4.8, va='top', color=RED)
+    ax.text(14, 27, 'Kích thước khoang thiết bị (600 / 860) là theo thiết bị phổ thông — chốt lại theo model thiết bị được chọn trước khi đóng tủ.  /  Appliance bay sizes (600 / 860) are generic — confirm against the selected appliance models before making the carcasses.', fontsize=4.8, va='top', color=RED)
     pdf.savefig(fig); plt.close(fig)
     # ================= page 2
     fig, ax = page('Quầy bar — hạng mục thi công, thiết bị, cấp thoát nước, điện', 'Bar — building works, equipment, water, power', 'BAR-02', 2, 2)
@@ -86,7 +86,7 @@ with PdfPages('Samarkand_Bar_Spec_R12-v12.1.pdf') as pdf:
             ['10', 'Sàn trong quầy\nFloor behind the bar', '≈ 5,7 m²', 'Gạch porcelain chống trơn R11 (không lát gạch bóng), dốc 1 % về phễu thu FD; chống thấm PU lên chân quầy 150.\nAnti-slip porcelain R11 (no polished tile), 1 % fall to the floor drain; PU membrane turned up 150.'],
             ['11', 'Phào + trần trên bar\nCornice + ceiling', '5.700', 'Phào gỗ sồi nhuộm óc chó + nẹp đồng ở +3.35; trần ô hộp như sảnh.\nOak cornice stained walnut + brass strip at +3.35; coffered ceiling as in the hall.']]
     y = table(ax, 13, 268, ['#', 'Hạng mục / Item', 'Kích thước / Size', 'Yêu cầu thi công / How to build'], rows, [7, 36, 30, 168], fs=4.6, rh=6.0)
-    ax.text(262, 272, '2. THIẾT BỊ (CHỦ ĐẦU TƯ CẤP) & ĐẦU CHỜ / EQUIPMENT (OWNER) & ROUGH-INS', fontsize=6.4, fontweight='bold')
+    ax.text(262, 272, '2. THIẾT BỊ (BÊN CẤP: CHƯA QUYẾT ĐỊNH) & ĐẦU CHỜ / EQUIPMENT (SUPPLY: TO BE CONFIRMED) & ROUGH-INS', fontsize=6.4, fontweight='bold')
     rows = [['B1', 'Máy làm đá / ice maker', '600', '0,6 kW', 'N1: cấp Ø21 + thoát Ø42'], ['B2 B3 B5 B6', 'Tủ mát dưới quầy ×4 / fridges', '600', '4 × 0,35', '—'],
             ['B4', 'Trên mặt: máy pha cà phê 2 group', '750', '3,5 kW · mạch riêng', 'N2: cấp Ø21 (lọc) + thoát Ø42'], ['B4', 'Máy xay cà phê ×2, máy xay sinh tố ×2', '—', '2,0 kW', '—'],
             ['B7', 'Tủ mát đứng / tall cooler', '860 × 2.050', '0,5 kW', '—'], ['F1', 'POS + ngăn kéo / POS + drawer', '500', '2 ổ + mạng LAN', '—'],
@@ -101,9 +101,9 @@ with PdfPages('Samarkand_Bar_Spec_R12-v12.1.pdf') as pdf:
     for i, t in enumerate(L): ax.text(262, y3 - 5 - i * 4.0, t, fontsize=4.7, va='top', color=INK if i % 2 == 0 else MUT)
     yq = y3 - 5 - len(L) * 4.0 - 6
     ax.text(262, yq, '3. CẦN XÁC NHẬN / TO BE CONFIRMED', fontsize=6.4, fontweight='bold', color=RED)
-    Qs = ['• Công suất và vị trí đầu chờ là SƠ BỘ theo thiết bị phổ thông — chốt theo model CĐT mua.', '  Loads and rough-in positions are PRELIMINARY for generic appliances — fix against the purchased models.',
+    Qs = ['• Công suất và vị trí đầu chờ là SƠ BỘ theo thiết bị phổ thông — chốt theo model thiết bị được chọn.', '  Loads and rough-in positions are PRELIMINARY for generic appliances — fix against the selected models.',
           '• Điểm đấu nối cấp thoát nước và tường hiện trạng sau bar: kiểm tra khi khảo sát.', '  Water / drain connection points and the existing wall behind the bar: check at the site survey.',
-          '• Ghế bar, đèn trống: chưa quyết định ai cấp — báo giá tách riêng.', '  Bar stools and pendants: supply not decided — price separately.',
+          '• Thiết bị bar, ghế bar, đèn trống: chưa quyết định ai cấp — báo giá tách riêng.', '  Bar equipment, stools and pendants: supply not decided — price separately.',
           '• Lối vào nhân viên phía nam rộng 740 (hẹp) — CĐT đã chấp nhận.', '  South staff entry is 740 clear (narrow) — accepted by the owner.']
     for i, t in enumerate(Qs): ax.text(262, yq - 5 - i * 4.0, t, fontsize=4.7, va='top', color=INK if i % 2 == 0 else MUT)
     pdf.savefig(fig); plt.close(fig)
