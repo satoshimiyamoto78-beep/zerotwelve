@@ -14,3 +14,4 @@ Steel sizes are preliminary (structural engineer to design). MEP: outlet / water
 |---|---|
 | `Samarkand_Scope_by_zone_R12-v12.1.xlsx` | Scope of works and specification by zone (13 zones, 75 items, VI/EN) in the contractor's quote layout: item, spec, L × D × H, unit, qty, who supplies, reference sheet, price cells. Agreed substitutions: oak stained walnut, marble-look porcelain, local cement tiles. Supply split for loose furniture and decorative lights is still open (`?`). |
 | `Samarkand_Mangal_Spec_R12-v12.1.pdf` | Mangal (charcoal): equipment plan 1:25, cook-line elevation, hearth / hood / flue specification, water, power, fire safety. Supersedes the mangal layout on CT-09 / ME-02. |
+| `Samarkand_Bar_Spec_R12-v12.1.pdf` | Bar: construction plan 1:25 with numbered units, cross section, front-counter build-up, building works, owner equipment with water / power rough-ins. |
