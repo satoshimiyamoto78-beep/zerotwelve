@@ -7,3 +7,10 @@
 | `Samarkand_BOQ_R12-v12.1.xlsx` | Quantities (VI/EN) with waste %, unit-price cells for the contractor |
 
 Steel sizes are preliminary (structural engineer to design). MEP: outlet / water points are preliminary positions; routes and sizing by the M&E contractor.
+
+## Added 12/2026 (after the contractor's questions)
+
+| File | What it is |
+|---|---|
+| `Samarkand_Scope_by_zone_R12-v12.1.xlsx` | Scope of works and specification by zone (13 zones, 75 items, VI/EN) in the contractor's quote layout: item, spec, L × D × H, unit, qty, who supplies, reference sheet, price cells. Agreed substitutions: oak stained walnut, marble-look porcelain, local cement tiles. Supply split for loose furniture and decorative lights is still open (`?`). |
+| `Samarkand_Mangal_Spec_R12-v12.1.pdf` | Mangal (charcoal): equipment plan 1:25, cook-line elevation, hearth / hood / flue specification, water, power, fire safety. Supersedes the mangal layout on CT-09 / ME-02. |
